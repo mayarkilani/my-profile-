@@ -8,7 +8,7 @@ import {
   FaDatabase, 
   FaGithub, 
   FaEnvelope, 
-  FaDownload, 
+  FaDownload, // تأكد من وجود هذا السطر هنا
   FaWhatsapp 
 } from 'react-icons/fa';
 
