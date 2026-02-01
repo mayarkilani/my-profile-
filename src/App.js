@@ -1,16 +1,7 @@
 import React from 'react';
 import './App.css';
 // استيراد كافة الأيقونات اللازمة من مكتبة Font Awesome
-import { 
-  FaReact, 
-  FaCode, 
-  FaServer, 
-  FaDatabase, 
-  FaGithub, 
-  FaEnvelope, 
-  FaDownload, // تأكد من وجود هذا السطر هنا
-  FaWhatsapp 
-} from 'react-icons/fa';
+import { FaReact, FaCode, FaServer, FaDatabase, FaGithub, FaEnvelope, FaWhatsapp, FaDownload } from 'react-icons/fa';;
 
 function App() {
   // مصفوفة المشاريع - يمكنك تعديل النصوص هنا بسهولة
